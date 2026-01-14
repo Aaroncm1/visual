@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 Stats | Clasificaciones y Récords</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilo para unificar los botones de los cuadros */
+        .btn-nav {
+            display: inline-block;
+            margin-top: 10px;
+            background: var(--color-acento);
+            color: white;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-nav:hover {
+            background-color: #b00500;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>F1 RACING Stats</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="clasificacion-pilotos-anual.html">Clasificación Anual</a></li>
+                <li><a href="Head-to-Head.html">Head-to-Head</a></li>
+                <li><a href="clasificacion-historica.html">Pilotos Históricos</a></li>
+                <li><a href="clasificacion-constructores.html">Constructores Históricos</a></li>
+                <li><a href="records-f1.html">Récords</a></li>
+                <li><a href="circuitos.html">Circuitos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="hero-section" style="text-align: center; padding: 40px 20px; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1504454663591-12631df35bbf?auto=format&fit=crop&w=1200') no-repeat center; color: white; border-radius: 8px; margin-bottom: 30px;">
+            <h2>Bienvenido a la Central de Estadísticas de F1</h2>
+            <p>Explora la historia, los récords y los trazados más icónicos del mundo.</p>
+        </div>
+
+        <div class="records-grid">
+            
+            <div class="record-card">
+                <img src="https://cdn-4.motorsport.com/images/amp/YW7J3deY/s1000/formula-1-abu-dhabi-gp-2021-th-2.webp" alt="Clasificación Anual">
+                <div class="record-info">
+                    <p class="pilot-name">CLASIFICACIÓN ANUAL</p>
+                    <p>Consulta los resultados temporada por temporada desde el año 2000.</p>
+                    <a href="clasificacion-pilotos-anual.html" class="btn-nav">Ver Clasificación</a>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <img src="https://img2.51gt3.com/rac/racer/202503/0ff8ae7649b447bd8e023f4e31dc4042.png?x-oss-process=style/_nowm" alt="Pilotos">
+                <div class="record-info">
+                    <p class="pilot-name">PILOTOS HISTÓRICOS</p>
+                    <p>Los campeones que forjaron la leyenda de la Fórmula 1.</p>
+                    <a href="clasificacion-historica.html" class="btn-nav">Ver Pilotos</a>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/MotorExpo_2014_MMB_07_Formula_One_Constructors%27_Trophy.jpg/250px-MotorExpo_2014_MMB_07_Formula_One_Constructors%27_Trophy.jpg" alt="Escuderías">
+                <div class="record-info">
+                    <p class="pilot-name">CONSTRUCTORES</p>
+                    <p>Las fábricas de sueños: Ferrari, McLaren, Mercedes y más.</p>
+                    <a href="clasificacion-constructores.html" class="btn-nav">Ver Equipos</a>
+                </div>
+            </div>
+
+             <div class="record-card">
+                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Guinness_World_Records_logo.svg/960px-Guinness_World_Records_logo.svg.png?20230519150850" alt="Records">
+                <div class="record-info">
+                    <p class="pilot-name">RÉCORDS MUNDIALES</p>
+                    <p>Pit stops, vueltas rápidas y los hitos históricos de la competición.</p>
+                    <a href="records-f1.html" class="btn-nav">Ver Récords</a>
+                </div>
+            </div>
+
+            <div class="record-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA1I2VoMHjUFf2y5b5yNcTRv8Q6b6E9m6nPQ&s" alt="Circuitos">
+                <div class="record-info">
+                    <p class="pilot-name">CIRCUITOS</p>
+                    <p>Explora los 18 trazados más emblemáticos y sus récords de vuelta.</p>
+                    <a href="circuitos.html" class="btn-nav">Ver Circuitos</a>
+                </div>
+            </div>
+
+           
+
+        </div>
+
+        <div style="margin-top: 50px; text-align: center; padding: 30px; background: #15151e; border-radius: 8px; color: white;">
+            <h3>Enlaces Oficiales y Redes</h3>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-top: 20px;">
+                <a href="https://www.formula1.com" target="_blank" style="color: white; text-decoration: none; background: #333; padding: 10px 20px; border-radius: 4px;">Página Oficial F1</a>
+                <a href="https://www.fia.com" target="_blank" style="color: white; text-decoration: none; background: #333; padding: 10px 20px; border-radius: 4px;">Sitio FIA</a>
+                <a href="https://www.instagram.com/f1/" target="_blank" style="color: white; text-decoration: none; background: #333; padding: 10px 20px; border-radius: 4px;">Instagram</a>
+                <a href="https://x.com/F1?lang=es" target="_blank" style="color: white; text-decoration: none; background: #333; padding: 10px 20px; border-radius: 4px;">Twitter/X</a>
+            </div>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #666; margin-top: 20px;">
+        <p>&copy; 2025 F1 RACING Stats</p>
+    </footer>
+</body>
+</html>
